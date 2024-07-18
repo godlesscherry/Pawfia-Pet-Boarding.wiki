@@ -1,6 +1,6 @@
 
 # Overview
-This project aims to create a web application that facilitates bookings for dog boarding. The application will be built using React for the frontend and Node.js for the backend. It will allow users to create accounts, view available boarding slots, book boarding for their dogs, and manage their bookings. The admin panel will enable administrators to manage bookings, view user details, and update boarding slot availability.
+This project aims to create a web application that facilitates bookings for dog boarding. The application will be built using React for the frontend and Node.js for the backend. It will allow users to create accounts, add pets to their account, view available boarding slots, book boarding for their dogs, and manage their bookings. The admin panel will enable administrators to manage bookings, view user details, and update boarding slot availability.
 
 ## Features
 
@@ -12,7 +12,8 @@ Login with email and password
 Password reset functionality
 
 ### User Dashboard:
-
+View my pets
+add/delete/update my pets
 View available boarding slots
 Book boarding for dogs
 View and manage existing bookings
@@ -21,9 +22,10 @@ Profile management (update personal details, change password, etc.)
 ### Booking System:
 
 Select boarding dates
-Provide dog details (name, breed, age, special requirements)
+Provide dog details (name, breed, age, special requirements)/ Select Pet
 View booking confirmation and details
-Admin Features
+
+## Admin Features
 
 ### Admin Dashboard:
 
