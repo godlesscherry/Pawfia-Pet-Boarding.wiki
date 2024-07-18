@@ -92,6 +92,7 @@ DELETE /api/admin/boarding-slots/:id - Delete boarding slot
   },
   "role": "string" (enum: ['user', 'admin'])
 }
+```
 ### Boarding Slot
 ```json
 
@@ -117,14 +118,14 @@ DELETE /api/admin/boarding-slots/:id - Delete boarding slot
 }
 ```
 ## User Stories
-As a user, I want to register an account so that I can book boarding for my dog.
-As a user, I want to log in to my account so that I can manage my bookings.
-As a user, I want to view available boarding slots so that I can choose a suitable time for my dog's boarding.
-As a user, I want to book a boarding slot for my dog so that I can ensure my dog is taken care of.
-As a user, I want to view and manage my bookings so that I can make changes if necessary.
-As an admin, I want to view all bookings so that I can manage the boarding slots effectively.
-As an admin, I want to manage boarding slots so that I can update availability and pricing.
-As an admin, I want to manage users so that I can ensure the system is used properly.
+* As a user, I want to register an account so that I can book boarding for my dog.
+* As a user, I want to log in to my account so that I can manage my bookings.
+* As a user, I want to view available boarding slots so that I can choose a suitable time for my dog's boarding.
+* As a user, I want to book a boarding slot for my dog so that I can ensure my dog is taken care of.
+* As a user, I want to view and manage my bookings so that I can make changes if necessary.
+* As an admin, I want to view all bookings so that I can manage the boarding slots effectively.
+* As an admin, I want to manage boarding slots so that I can update availability and pricing.
+* As an admin, I want to manage users so that I can ensure the system is used properly.
 
 ## Development Plan
 Setup Development Environment:
