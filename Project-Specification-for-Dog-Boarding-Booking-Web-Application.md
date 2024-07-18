@@ -128,30 +128,31 @@ DELETE /api/admin/boarding-slots/:id - Delete boarding slot
 * As an admin, I want to manage users so that I can ensure the system is used properly.
 
 ## Development Plan
-Setup Development Environment:
 
-Initialize Git repository
-Setup React project with create-react-app
-Setup Node.js project with Express
-Configure MongoDB and Mongoose
-Implement User Authentication:
+### Setup Development Environment:
 
-Create user registration and login endpoints
-Implement JWT authentication
-Create frontend components for registration and login
-Develop User Dashboard:
+* Initialize Git repository
+* Setup React project with create-react-app
+* Setup Node.js project with Express
+* Configure MongoDB and Mongoose
+* Implement User Authentication:
 
-Create API endpoints for fetching and managing boarding slots
-Implement booking system
-Develop frontend components for viewing and booking slots
-Build Admin Panel:
+* Create user registration and login endpoints
+* Implement JWT authentication
+* Create frontend components for registration and login
+* Develop User Dashboard:
 
-Create API endpoints for managing users and bookings
-Develop frontend components for admin dashboard
-Implement slot management features
-Testing and Deployment:
+* Create API endpoints for fetching and managing boarding slots
+* Implement booking system
+* Develop frontend components for viewing and booking slots
+* Build Admin Panel:
 
-Write unit and integration tests
-Setup CI/CD pipeline
-Deploy application to cloud service (e.g., AWS, Heroku)
-This specification provides a comprehensive roadmap for developing the Dog Boarding Booking Web Application. It includes user and admin features, technical requirements, API endpoints, database schema, user stories, and a development plan.
+* Create API endpoints for managing users and bookings
+* Develop frontend components for admin dashboard
+* Implement slot management features
+* Testing and Deployment:
+
+* Write unit and integration tests
+* Setup CI/CD pipeline
+* Deploy application to cloud service (e.g., AWS, Heroku)
+* This specification provides a comprehensive roadmap for developing the Dog Boarding Booking Web Application. It includes user and admin features, technical requirements, API endpoints, database schema, user stories, and a development plan.
