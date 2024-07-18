@@ -5,7 +5,7 @@ This project aims to create a web application that facilitates bookings for dog 
 ## Features
 
 ### User Features
-User Registration and Authentication:
+### User Registration and Authentication:
 
 Sign up with email and password
 Login with email and password
