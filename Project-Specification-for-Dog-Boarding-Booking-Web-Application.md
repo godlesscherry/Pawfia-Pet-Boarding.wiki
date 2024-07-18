@@ -60,6 +60,7 @@ POST /api/login - Login a user
 POST /api/reset-password - Reset user password
 GET /api/profile - Get user profile
 PUT /api/profile - Update user profile
+POST /api/profile
 GET /api/boarding-slots - Get available boarding slots
 POST /api/bookings - Create a new booking
 GET /api/bookings - Get user bookings
